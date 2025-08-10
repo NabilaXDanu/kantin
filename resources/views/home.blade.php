@@ -172,7 +172,7 @@
     </section>
 
     <style>
-        .hero-section {
+        .hero-section {  
             position: relative;
             overflow: hidden;
         }
